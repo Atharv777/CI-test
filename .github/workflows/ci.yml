@@ -7,7 +7,7 @@ jobs:
     runs-on: ltz-2core
     steps:
       - uses: actions/checkout@v5
-      - run: nproc && cat README.md
+      - run: nproc; env | sort | head -3
   after:
     needs: build
     runs-on: ltz-1core
